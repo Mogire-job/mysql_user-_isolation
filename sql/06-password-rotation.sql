@@ -1,0 +1,2 @@
+-- Example for regular password rotation (run monthly)
+-- ALTER USER 'auth_svc'@'10.0.1.%' IDENTIFIED BY '${NEW_AUTH_SVC_PASSWORD}';
